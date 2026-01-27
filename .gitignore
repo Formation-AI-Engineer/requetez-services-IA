@@ -46,8 +46,7 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Données (trop volumineuses pour Git)
-data/
+# Archives zip
 *.zip
 
 # Logs
