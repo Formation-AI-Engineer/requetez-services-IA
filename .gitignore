@@ -49,6 +49,9 @@ Thumbs.db
 # Archives zip
 *.zip
 
+# Documentation locale (brief, consignes, présentations)
+docs/
+
 # Logs
 *.log
 logs/
