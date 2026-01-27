@@ -1,0 +1,21 @@
+[project]
+name = "fashion-trend-intelligence"
+version = "0.1.0"
+description = "Segmentation vestimentaire avec SegFormer via l'API Hugging Face"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.32.0",
+    "pillow>=10.0.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "python-dotenv>=1.0.0",
+    "jupyter>=1.0.0",
+    "ipykernel>=6.0.0",
+    "pandas>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mlflow>=2.0.0",
+]
